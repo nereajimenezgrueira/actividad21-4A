@@ -1,0 +1,50 @@
+site_name: Actividad 2.1 - Documentación
+site_description: Documentación de los ejercicios 1B, 2B, 3B y 4B de la Actividad 2.1
+site_author: Nerea Jiménez
+site_url: https://nereajimenezgrueira.github.io/actividad21-4A/
+repo_url: https://github.com/nereajimenezgrueira/actividad21-4A
+repo_name: nereajimenezgrueira/actividad21-4A
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Modo oscuro
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.details
+
+nav:
+  - Inicio: index.md
+  - Ejercicio 1B (S3): ejercicio1B.md
+  - Ejercicio 2B (Amplify + GitHub): ejercicio2B.md
+  - Ejercicio 3B (Amplify sin Git): ejercicio3B.md
+  - Ejercicio 4B (S3 + Amplify + CloudFront): ejercicio4B.md
+  - Ejercicio 4A (MkDocs): ejercicio4A.md
